@@ -1,8 +1,9 @@
 # no·sé zé·mi
 "ノ·セ ゼ·ミ (no·sé zé·mi)" is a minimal musical instrument app designed to let you freely manipulate the voices of cicadas.
 
-"ノ·セ ゼ·ミ（no·sé zé·mi）" は、セミの声を自由に操るためのミニマルな演奏アプリです。
-
+"ノ·セ ゼ·ミ (no·sé zé·mi)" は、セミの声を自由に操るためのミニマルな演奏アプリです。
+<br />
+<br />
 
 ## Privacy Policy
 
@@ -12,17 +13,21 @@ This privacy policy governs your use of the application "no·sé zé·mi" (herei
 The App does not collect, store, or share any personal information, including but not limited to your name, email address, phone number, location data, or device identifiers. The App does not include any third-party advertisements or analytics tools (such as Google Analytics).
 
 ### 2. Data Storage and Transmission
-All data generated or used within the App is saved strictly on your local device. No data is transmitted to external servers or third parties.
+No personal information is generated, stored, or transmitted to external servers or third parties through your use of the App.
 
 ### 3. Changes to This Privacy Policy
 This Privacy Policy may be updated from time to time for any reason. We will notify you of any changes by posting the new Privacy Policy on this page. 
 
 ### 4. Contact Us
-If you have any questions regarding privacy while using the App, or have questions about our practices, please contact us via:
+If you have any questions regarding privacy while using the App, please contact us via:
 
-* Contact / Support: [https://github.com/osakayaso/nosezemi/issues/](https://github.com/osakayaso/nosezemi/issues/1)
-* Effective Date: Aug 25, 2026
+* Contact / Support: [https://github.com/osakayaso/nosezemi/issues/](https://github.com/osakayaso/nosezemi/issues/)
 
+
+Effective Date: Aug 25, 2026<br />
+Last Updated: Aug 27, 2026
+
+<br />
 
 ## プライバシーポリシー
 
@@ -34,7 +39,7 @@ If you have any questions regarding privacy while using the App, or have questio
 
 ### 2. データの保存および送信
 
-本アプリ内で生成または使用されるすべてのデータは、ユーザーのローカルデバイス（端末内）にのみ保存されます。外部のサーバーや第三者にデータが送信されることはありません。 
+本アプリのご利用に際して、個人情報が生成、保存、または外部に送信されることはありません。
 
 ### 3. プライバシーポリシーの変更
 
@@ -42,7 +47,9 @@ If you have any questions regarding privacy while using the App, or have questio
 
 ### 4. お問い合わせ
 
-本アプリのご利用におけるプライバシーに関するご質問や、弊社の取り組みに関するご質問がある場合は、以下よりお問い合わせください。 
+本アプリのご利用におけるプライバシーに関するご質問は以下よりお問い合わせください。 
 
-* お問い合わせ / サポート窓口: [https://github.com/osakayaso/nosezemi/issues/](/goto?url=CAESUQHrOzAV7WCW6TRD6ife_0BBSVNHYc8ubdbX5vRqiIOpAfTFWE5RkINOfMmHzD-V6SwxM-r3AGC7FyGAqeg4INdOObvCBnHxCnrj0ww-DFL1kw)
-* 発効日: 2026年8月25日
+* お問い合わせ / サポート窓口: [https://github.com/osakayaso/nosezemi/issues/](https://github.com/osakayaso/nosezemi/issues/)
+
+発効日: 2026年8月25日<br />
+修正日: 2026年8月27日
